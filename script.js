@@ -651,6 +651,9 @@
 // totalEmployees();
 
 
+//Day 5//
+
+
 // // Task 1: Employee Salary
 
 // function yearlySalary(monthlySalary) {
@@ -995,4 +998,250 @@
 // console.log("Name :", name);
 // console.log("Department :", department);
 // console.log("Salary :", salary);
+
+
+//Day 6//
+
+// Task 1 - Find the Highest Salary
+
+// let employees = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// let highest = employees[0];
+
+// for (let i = 1; i < employees.length; i++) {
+//     if (employees[i].salary > highest.salary) {
+//         highest = employees[i];
+//     }
+// }
+
+// console.log("Highest Salary :", highest.salary);
+// console.log("Employee Name :", highest.name);
+
+
+// // Task 2 - Find Employee by ID
+
+// let employees2 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// let searchId = 103;
+// let found = false;
+
+// for (let i = 0; i < employees2.length; i++) {
+//     if (employees2[i].id === searchId) {
+//         console.log("Employee Found");
+//         console.log("Name :", employees2[i].name);
+//         console.log("Salary :", employees2[i].salary);
+//         found = true;
+//     }
+// }
+
+// if (!found) {
+//     console.log("Employee Not Found");
+// }
+
+
+// // Task 3 - Calculate Salary with Bonus
+
+// let employees3 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// let bonus = 5000;
+
+// for (let i = 0; i < employees3.length; i++) {
+//     console.log(employees3[i].name + " : " + (employees3[i].salary + bonus));
+// }
+
+
+// // Task 4 - Experience Check
+
+// let employees4 = [
+//     { name: "Naveen", experience: 2 },
+//     { name: "John", experience: 7 },
+//     { name: "Arun", experience: 5 }
+// ];
+
+// for (let i = 0; i < employees4.length; i++) {
+//     if (employees4[i].experience >= 5) {
+//         console.log(employees4[i].name + " - Senior Employee");
+//     } else {
+//         console.log(employees4[i].name + " - Junior Employee");
+//     }
+// }
+
+
+// // Task 5 - Display Only Employee Names
+
+// let employees5 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// for (let i = 0; i < employees5.length; i++) {
+//     console.log(employees5[i].name);
+// }
+
+
+// // Task 6 - Display Employee IDs
+
+// let employees6 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// for (let i = 0; i < employees6.length; i++) {
+//     console.log(employees6[i].id);
+// }
+
+
+// // Task 7 - Find Total Salary
+
+// let employees7 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// let totalSalary = 0;
+
+// for (let i = 0; i < employees7.length; i++) {
+//     totalSalary += employees7[i].salary;
+// }
+
+// console.log("Total Salary :", totalSalary);
+
+
+// // Task 8 - Employees Earning More Than 40000
+
+// let employees8 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// for (let i = 0; i < employees8.length; i++) {
+//     if (employees8[i].salary > 40000) {
+//         console.log(employees8[i].name);
+//     }
+// }
+
+
+// // Task 9 - Increase Salary
+
+// let employees9 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// for (let i = 0; i < employees9.length; i++) {
+//     employees9[i].salary += 5000;
+//     console.log(employees9[i].name + " : " + employees9[i].salary);
+// }
+
+
+// // Task 10 - Employee Report
+
+// let employees10 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// for (let i = 0; i < employees10.length; i++) {
+//     console.log(`
+// Employee Name : ${employees10[i].name}
+// Employee ID : ${employees10[i].id}
+// Salary : ${employees10[i].salary}
+// `);
+// }
+
+
+// Challenge Task
+
+// let employees11 = [
+//     { name: "Naveen", id: 101, salary: 30000 },
+//     { name: "John", id: 102, salary: 60000 },
+//     { name: "Arun", id: 103, salary: 45000 }
+// ];
+
+// console.log("Total Employees :", employees11.length);
+
+// let highestSalary = employees11[0];
+// let lowestSalary = employees11[0];
+// let total = 0;
+
+// for (let i = 0; i < employees11.length; i++) {
+
+//     total += employees11[i].salary;
+
+//     if (employees11[i].salary > highestSalary.salary) {
+//         highestSalary = employees11[i];
+//     }
+
+//     if (employees11[i].salary < lowestSalary.salary) {
+//         lowestSalary = employees11[i];
+//     }
+// }
+
+// console.log("Highest Salary :", highestSalary.salary);
+// console.log("Lowest Salary :", lowestSalary.salary);
+// console.log("Total Salary :", total);
+
+// console.log("Highest Salary Employee :", highestSalary.name);
+// console.log("Lowest Salary Employee :", lowestSalary.name);
+
+// console.log("Employees earning more than 40000");
+
+// for (let i = 0; i < employees11.length; i++) {
+//     if (employees11[i].salary > 40000) {
+//         console.log(employees11[i].name);
+//     }
+// }
+
+// let search = 102;
+// let employeeFound = false;
+
+// for (let i = 0; i < employees11.length; i++) {
+//     if (employees11[i].id === search) {
+//         console.log("Employee Found");
+//         console.log("Name :", employees11[i].name);
+//         console.log("Salary :", employees11[i].salary);
+//         employeeFound = true;
+//     }
+// }
+
+// if (!employeeFound) {
+//     console.log("Employee Not Found");
+// }
+
+// console.log("Salary After Bonus");
+
+// for (let i = 0; i < employees11.length; i++) {
+//     console.log(employees11[i].name + " : " + (employees11[i].salary + 5000));
+// }
+
+// console.log("Employee Report");
+
+// for (let i = 0; i < employees11.length; i++) {
+//     console.log(`
+// Employee Name : ${employees11[i].name}
+// Employee ID : ${employees11[i].id}
+// Salary : ${employees11[i].salary}
+// `);
+// }
+
+
+
 
